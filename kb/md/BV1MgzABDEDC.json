@@ -1,0 +1,894 @@
+{
+  "info": {
+    "uploader": "喵森凛",
+    "uploader_id": "27326597",
+    "like_count": 7491,
+    "tags": [
+      "绝区零攻略",
+      "式舆防卫战",
+      "绝区零防卫战",
+      "喵森凛",
+      "绝区零最新深渊",
+      "叶瞬光",
+      "绝区零实战主播",
+      "2.5防卫战",
+      "主播",
+      "绝区零"
+    ],
+    "thumbnail": "http://i2.hdslb.com/bfs/archive/a25d6cebddce7e361762957a9ebb9de66aa298a5.jpg",
+    "description": "每天直播素材太多根本剪不完\n忙飞起，天天都有坐不完的牢\n不能熬夜，不要熬夜\n\n\n绝区零非官方交流群：\n985346954（未满）\n276905798（已满）\n234029774（已满）\n开播有提醒\n晚上直播期间扫码帮深渊\n请点点免费的赞和关注\n想要调号培养和打深渊的伙伴\n可以来我直播间\n我是喵森，一个有点操作更有思路的游戏解说",
+    "timestamp": 1769118553,
+    "view_count": 209454,
+    "comment_count": 3541,
+    "id": "BV1MgzABDEDC",
+    "_old_archive_ids": [
+      "bilibili 115940914106711_part1"
+    ],
+    "title": "【绝区零】1月23日深渊刷新，水温烫熟了！",
+    "http_headers": {
+      "Referer": "https://www.bilibili.com/video/BV1MgzABDEDC/"
+    },
+    "duration": 551.543,
+    "subtitles": {
+      "danmaku": [
+        {
+          "ext": "xml",
+          "url": "https://comment.bilibili.com/25950625222.xml"
+        }
+      ]
+    },
+    "webpage_url": "https://www.bilibili.com/video/BV1MgzABDEDC/",
+    "webpage_url_basename": "BV1MgzABDEDC",
+    "webpage_url_domain": "bilibili.com",
+    "extractor": "BiliBili",
+    "extractor_key": "BiliBili",
+    "thumbnails": [
+      {
+        "url": "http://i2.hdslb.com/bfs/archive/a25d6cebddce7e361762957a9ebb9de66aa298a5.jpg",
+        "id": "0"
+      }
+    ],
+    "display_id": "BV1MgzABDEDC",
+    "fulltitle": "【绝区零】1月23日深渊刷新，水温烫熟了！",
+    "duration_string": "9:11",
+    "upload_date": "20260122",
+    "epoch": 1796924005,
+    "format": "720P 准高清+30280 - audio only",
+    "format_id": "30066+30280",
+    "ext": "mp4",
+    "protocol": "https+https",
+    "filesize_approx": 75022395,
+    "tbr": 1088.182,
+    "width": 1280,
+    "height": 720,
+    "resolution": "1280x720",
+    "fps": 30.002,
+    "dynamic_range": "SDR",
+    "vcodec": "hev1.1.6.L120.90",
+    "vbr": 914.677,
+    "aspect_ratio": 1.78,
+    "acodec": "mp4a.40.2",
+    "abr": 173.505,
+    "_type": "video",
+    "_version": {
+      "version": "2026.12.06",
+      "release_git_head": "7912b5ffb83f2ec6781f7945c295edd493522224",
+      "repository": "yt-dlp/yt-dlp"
+    }
+  },
+  "summary": {
+    "title": "绝区零深渊伊瑟尔德+老鼠+雨果打法",
+    "game": "绝区零",
+    "summary": "本期攻略针对深渊关卡，BOSS组合为伊瑟尔德、老鼠、雨果三敌人同时出现，难度极高。房间一处于以太帷幕中时代理人攻击力提升25%，命中敌人无视10%物理伤害。得分上限50000分，S级需25000分、A级16000分、B级8000分。上路推荐小光等主C，中路推荐小光、爱丽丝等，下路推荐小光、老玛、伊芙琳、爱丽丝。排除星月、雅薇、青衣、朱青、猫又、比利。追击队可用马卡巴卡+橘福福+奥菲斯+特林。开局操作：琉音接弹反出场→送客触发小光大招→站场打失衡。",
+    "chapters": [
+      {
+        "t": "00:00",
+        "title": "深渊关卡配置与队伍分工",
+        "points": [
+          "BOSS组合：伊瑟尔德+老鼠+雨果三敌人同时出现，难度极高",
+          "上路打伊瑟尔德用以太主C（小光等），中路用星剑雅和爱丽丝，下路给佳音，雨果给强攻",
+          "排除角色：星月、雅薇不要使用；青衣、朱青不上（因敌方有以太抗/野电抗）",
+          "追击队应对三间电抗可用马卡巴卡+橘福福+奥菲斯+特林"
+        ]
+      },
+      {
+        "t": "00:00",
+        "title": "开局操作与房间一机制",
+        "points": [
+          "房间一处于以太帷幕中时代理人攻击力提升25%，命中敌人无视10%物理伤害",
+          "得分上限50000分，时间越靠前加成系数越高",
+          "S级评分需25000分、A级16000分、B级8000分",
+          "开局操作：琉音接弹反出场→送客触发小光大招→站场打失衡"
+        ]
+      },
+      {
+        "t": "02:17",
+        "title": "实战得分演示",
+        "points": [
+          "当前得分倍率x5.0累计144/8000，角色血条满值10456/10456",
+          "伤害数值3070，技能栏含按键C、Z、Space"
+        ]
+      },
+      {
+        "t": "04:35",
+        "title": "高得分阶段战斗画面",
+        "points": [
+          "当前得分倍率x1.6累计31225/25000，已达S级目标",
+          "角色血量4840/10558，伤害数值显示3868、8947等"
+        ]
+      }
+    ],
+    "entities": {
+      "bosses": [
+        {
+          "name": "伊瑟尔德",
+          "detail": "上路BOSS，可用以太主C打"
+        },
+        {
+          "name": "老鼠",
+          "detail": "中路BOSS，不好打"
+        },
+        {
+          "name": "雨果",
+          "detail": "下路BOSS，给强攻"
+        }
+      ],
+      "items": [],
+      "skills": [
+        {
+          "name": "小光大招",
+          "detail": "送客触发小光大招"
+        },
+        {
+          "name": "弹反",
+          "detail": "琉音接弹反出场"
+        }
+      ],
+      "locations": [
+        {
+          "name": "房间一",
+          "detail": "处于以太帷幕中时代理人攻击力提升25%，命中敌人无视10%物理伤害，得分上限50000分"
+        }
+      ]
+    },
+    "build": {
+      "weapons_S": [],
+      "weapons_A": [],
+      "drive_discs": [],
+      "sub_stats": [],
+      "teams": [
+        "上路：小光+伊芙琳/老玛/雅/仪玄/鲨鱼/章鱼（以太主C打伊瑟尔德）",
+        "中路：小光+爱丽丝/雅/鲨鱼/柏妮丝/章鱼",
+        "下路：小光+老玛+伊芙琳/爱丽丝",
+        "追击队：马卡巴卡+橘福福+奥菲斯+特林（应对电抗敌人）"
+      ],
+      "main_stats": {},
+      "panel": ""
+    },
+    "tips": [
+      "星月、雅薇不要使用，因敌方有以太抗性",
+      "青衣、朱青不上场",
+      "猫又、比利不要上场",
+      "开局先琉音弹反出场再送客触发小光大招",
+      "房间一早期时间段得分倍率更高，优先在前期打出高伤害"
+    ],
+    "open_questions": [
+      "具体音擎推荐未提及",
+      "驱动盘套装选择未提及",
+      "主词条与副词条优先级未提及",
+      "毕业面板数值（攻击、暴击、暴伤等）未给出",
+      "02:00至08:00时间段内容无法提取有效信息",
+      "伯利斯启动机制细节不明",
+      "马克巴卡+耀佳音组合的具体分工未细说"
+    ]
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 120.0,
+      "text": "卧槽伊瑟尔德！伊瑟尔德，我我我操！这这你妈？这是人的，这我这怎么打？伊瑟尔德加老鼠，我操！你妈？加雨果，我我我我这伊瑟尔德加老鼠加雨果全你妈？我操！我操！我操！我操！这就这一期的水温。我就这么说，这一期的水温我他妈几乎每一个深渊主播他的排队都是爆满。我估计我他妈要连续加班一周，甚至连续加班两周。这他妈太难打了。一拳他可以打上路，一拳打老鼠不好打，但是一拳他他可以打伊瑟尔德。这一周的号绝逼他妈老死我。这一周的号真真绝逼他妈老死。第一个以太为目，这一个呢冰伤和物理伤。上面一层用小光打，中间这一层用星剑雅和爱丽丝打。那么冰一伤就星剑雅，物理那就爱丽丝，属伯也可以哈，属伯也可以。星月就不要不要想了，雅薇也不要想了。他这边以太抗的野电抗，所以这边青衣也不要想了，朱青也不要想了。OK，下路是给佳音的，这个雨果是给强攻的，马克巴卡还有耀佳音，这两个是喝大汤。三间电抗哈，三间电抗就追击队。你可以用马卡巴卡加一个橘福福，加一个奥菲斯加特林。像什么猫又比利，你们那些就不要端出来了。可能很多那个伯利斯你需要启动出来。然后你如果觉得打中间和下面会比较难的话，来找主播帮忙。开局琉音接个弹反出场，站场神送客触发小光大招，琉音站场打失衡，送客触发小光大招。"
+    },
+    {
+      "start": 120.0,
+      "end": 180.0,
+      "text": "您提供的材料存在明显问题，无法进行有效修正：\n\n1. **A** 包含大量乱码字符（如\"谷9ZOO羽\"、\"点．馭到\"），并非可读文本。\n2. **B** 和 **C** 均为日语/中文片段，与 A 的内容完全不匹配，无法作为参考依据。\n\n三者之间没有共同主题或对应关系，不存在\"同音错字\"可供比对修正的条件。请提供实际可读取的、内容一致的视频转写文本，以便完成修正任务。"
+    },
+    {
+      "start": 180.0,
+      "end": 210.0,
+      "text": "Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise"
+    },
+    {
+      "start": 210.0,
+      "end": 240.0,
+      "text": "由于 B 和 C 的内容均为乱码或无关片段（\"UD10106255...\"、\"耶今天开始\"），无法作为参考依据。因此仅保留 A 原文如下：\n\nUD10106255d1一谷0L10102255 od)谷00一 皿〗@1亠河一动谷一"
+    },
+    {
+      "start": 240.0,
+      "end": 360.0,
+      "text": "谷00:01:87 点按·取消 仍们：87 00:02:32 10100290.11 吗0恣0冫谷丷@№囤卜谷@"
+    },
+    {
+      "start": 360.0,
+      "end": 480.0,
+      "text": "STR 5/6徑加应10》是50，0/60/6 属性加成动00g 0p0C0s00c05p0c0@仍们：72O们：96A3S1．乁谷05p0c0、过0谷谷0一000一谷0／一一000ASSIST．谷O"
+    },
+    {
+      "start": 480.0,
+      "end": 551.54,
+      "text": "With a heart like fire, hey, she got it. Can you feel her? She walks around with a double desire."
+    }
+  ],
+  "frames": [
+    {
+      "t": 0.0,
+      "text": "界面显示房间一机制说明及挑战目标（25000/16000/8000分）。文字推荐上、中、下路主C组合，包含小光、伊芙琳、老玛、雅、鲨鱼、仪玄、爱丽丝、雅、柏妮丝、章鱼。右侧显示敌人抗性为冰、电属性。底部字幕提及“比利”。\n[面板数值OCR]\n## 房间一\n\n- 处于[以太帷幕]中时，代理人的攻击力提升25%\n\n- 代理人命中敌人时，无视敌人10%的物理属性伤害\n\n- 本关内，对敌人造成伤害可获得伤害得分，击败得分\n\n- 本关内，不同时间段获得的分数将额外享受倍率加成，时间越靠前，加成系数越高，加成后总得分上限为50000分。\n\n## 挑战目标\n\nS 本房间评分达到25000分\n\nA 本房间评分达到16000分\n\nB 本房间评分达到8000分\n\n## 上路主C推荐：小光、伊芙琳、老玛、雅、仪玄、鲨鱼、章鱼\n\n中路主C推荐：小光、爱丽丝、雅老鼠、鲨鱼、柏妮丝、章鱼\n\n## 下路主C推荐：\n\n小光、老玛、伊芙琳、爱丽丝、\n\n比利你们那些就不要端出来了"
+    },
+    {
+      "t": 137.9,
+      "text": "界面显示分数1474PTS，当前得分倍率x5.0累计144/8000。角色血条满值10456/10456，伤害数值3070。右下角技能栏含按键C、Z、Space。场景为工业风建筑区域。\n[面板数值OCR]\n当前得分：(x5.0) 144/8000"
+    },
+    {
+      "t": 275.8,
+      "text": "- 界面：左上角血量4840/10558，右上角29分；得分31225/25000，剩余时间00:02:56。右下角按键提示Space、Q及图标。\n- 战斗：角色正在攻击敌人，显示伤害数值3868、8947、3、13。\n- 文字：右上角水印“喵桑暴”，左上角分数0869PTS。\n[面板数值OCR]\n当前得分：(x1.6) 31225/25000"
+    },
+    {
+      "t": 413.7,
+      "text": "角色：绿发戴墨镜，金色尖刺肩甲与黑手套，手持发光武器。背景：紫红光影特效。文字：右上角“喵森凛 bilibili”，右下角UID 10106255。无界面/地图/数值/BOSS信息。\n[面板数值OCR]\n## 喵森凛 bilibili"
+    }
+  ],
+  "asr": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "我操伊瑟尔德！伊瑟尔德，我我我操！这这你吗？这是人的，这我这怎么打？伊瑟尔德加老鼠，我操！在你吗？加雨果，我我我我这伊瑟尔德加老鼠加雨果全你吗？我操！我操！我操！我操！这这就这一期的水温。我就这么说，这一期的水温我他妈几乎每一个深渊主播他的排队都是爆满。我估计我他妈要连续加班一周，甚至连续加班两周。这他妈太难打了。一拳他可以打上路，一拳打老鼠不好打，但是一拳他他可以打伊瑟尔德。这一周的号绝逼他妈老死我。这一周的号真真绝逼他妈老死。第一个以太为目，这这一个呢冰伤和物理伤。上面一层用小光打，中间这一层用星剑雅和爱丽丝打。然后冰一伤就星剑雅，物理那就爱丽丝，蜀国也可以哈，蜀国也可以。星月就不要不要想了，雅薇也不要想了。他这边以太抗的野电抗，所以这边青一也不要想了，朱青也不要想了。OK，下路是给佳音的，这个雨果是给强攻的，马克巴卡还有耀加一，这两个适合适合大汤。"
+    },
+    {
+      "start": 60.0,
+      "end": 120.0,
+      "text": "三间电抗哈，三间电抗就追击队。你可以用马卡巴卡加一个橘虎虎，加一个奥菲斯加特林。像什么猫又比利，你们那些就不要端出来了。可能很多那个伯利斯你需要启动出来。然后你如果觉得打中间和下面会比较难的话，来找主播帮忙。剑由我来掌握，剑我架起。"
+    },
+    {
+      "start": 120.0,
+      "end": 180.0,
+      "text": "ここは私の。ああ。あ"
+    },
+    {
+      "start": 180.0,
+      "end": 240.0,
+      "text": "Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise! Let's catch a buzz. Surprise"
+    },
+    {
+      "start": 240.0,
+      "end": 300.0,
+      "text": "バーチャルミュー。おきのどき様。どうしたわっち。勝利を上となし。将らはこれにする。"
+    },
+    {
+      "start": 300.0,
+      "end": 360.0,
+      "text": "一挑，五一。这个"
+    },
+    {
+      "start": 360.0,
+      "end": 420.0,
+      "text": "Girl a long time when we well boy lucky girl. Poppy girl and then poppy girl and we push my plug like a soggy girl. You give me the sexy as fine and make quick of cocky girl. She makes me go. She makes me go. She makes me go. She makes me go."
+    },
+    {
+      "start": 420.0,
+      "end": 480.0,
+      "text": "ああ現実行どうせん。ススル。スピード。ターゲットロック。現実プレイ。もうやしましょう。停止。停止。"
+    },
+    {
+      "start": 480.0,
+      "end": 540.0,
+      "text": "챔피언 같기도 해서. 가력준. 가력준. 보너리오, 왜리니 쫓아."
+    },
+    {
+      "start": 540.0,
+      "end": 551.54,
+      "text": "With a heart like fire, hey, she got it. Can you feel her? She walk around with a double desire."
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "卧槽伊斯尔德"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "我我卧槽"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "这这你这是人的"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "这我这怎么打 重置全部"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "这我这怎么打"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "伊斯尔德加老鼠"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "卧槽再你加雨果"
+    },
+    {
+      "start": 11.0,
+      "end": 14.0,
+      "text": "我我我我这伊斯尔德加老鼠加雨果"
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "全你卧槽"
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "全你卧槽 重置全部 下一步"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "卧槽卧槽"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "卧槽这这就这一期的水温"
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "text": "我就这么说"
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "我他妈几乎每一个深渊主播"
+    },
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "text": "他的排队都是爆满"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "我估计我他要连续加班”周"
+    },
+    {
+      "start": 25.0,
+      "end": 26.0,
+      "text": "我估计我他要连续加班一周 我估计我他要连续加班”周"
+    },
+    {
+      "start": 26.0,
+      "end": 27.0,
+      "text": "甚至连续加班两周"
+    },
+    {
+      "start": 27.0,
+      "end": 28.0,
+      "text": "这他妈太难打了"
+    },
+    {
+      "start": 28.0,
+      "end": 29.0,
+      "text": "一拳他可以打上路"
+    },
+    {
+      "start": 29.0,
+      "end": 30.0,
+      "text": "一拳打老鼠不好打"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "但是一拳他可以打伊斯尔的"
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "text": "这一周的号绝逼他牢死·"
+    },
+    {
+      "start": 34.0,
+      "end": 35.0,
+      "text": "我这一周的号"
+    },
+    {
+      "start": 35.0,
+      "end": 36.0,
+      "text": "这这绝逼他老死我个以太为幕 这这绝逼他老死我一个以太为幕》"
+    },
+    {
+      "start": 36.0,
+      "end": 37.0,
+      "text": "这这绝逼他老死我一个以太为幕》"
+    },
+    {
+      "start": 37.0,
+      "end": 38.0,
+      "text": "这这一个呢"
+    },
+    {
+      "start": 38.0,
+      "end": 39.0,
+      "text": "冰伤和物理伤"
+    },
+    {
+      "start": 39.0,
+      "end": 40.0,
+      "text": "上面一层用小光打"
+    },
+    {
+      "start": 40.0,
+      "end": 41.0,
+      "text": "上面一层光打 上面一层用小光打"
+    },
+    {
+      "start": 41.0,
+      "end": 43.0,
+      "text": "中间这一层用新剑雅和爱丽丝打）"
+    },
+    {
+      "start": 43.0,
+      "end": 44.0,
+      "text": "那冰一场就新剑雅"
+    },
+    {
+      "start": 44.0,
+      "end": 46.0,
+      "text": "物理那就爱丽丝"
+    },
+    {
+      "start": 46.0,
+      "end": 47.0,
+      "text": "蜀伯也可以哈蜀伯也可以"
+    },
+    {
+      "start": 47.0,
+      "end": 49.0,
+      "text": "新月就不要不要想了"
+    },
+    {
+      "start": 49.0,
+      "end": 50.0,
+      "text": "亚威也不要想了"
+    },
+    {
+      "start": 50.0,
+      "end": 51.0,
+      "text": "这边以太抗的以电抗"
+    },
+    {
+      "start": 51.0,
+      "end": 53.0,
+      "text": "所以这边青衣也不要想了，"
+    },
+    {
+      "start": 53.0,
+      "end": 55.0,
+      "text": "朱青也不要想了OK"
+    },
+    {
+      "start": 55.0,
+      "end": 56.0,
+      "text": "下路是给嘉茵的"
+    },
+    {
+      "start": 56.0,
+      "end": 57.0,
+      "text": "这个鱼骨是给强攻的"
+    },
+    {
+      "start": 57.0,
+      "end": 58.0,
+      "text": "还有耀嘉茵"
+    },
+    {
+      "start": 58.0,
+      "end": 60.0,
+      "text": "这两个是喝大汤；三间电抗哈"
+    },
+    {
+      "start": 60.0,
+      "end": 61.0,
+      "text": "这两个是喝大汤；三间电抗ßåD"
+    },
+    {
+      "start": 61.0,
+      "end": 63.0,
+      "text": "三间电抗就追击队"
+    },
+    {
+      "start": 63.0,
+      "end": 65.0,
+      "text": "你可以用玛卡巴卡加一个橘福福〕"
+    },
+    {
+      "start": 65.0,
+      "end": 66.0,
+      "text": "加一个office加特林 加一个0什ice加特林"
+    },
+    {
+      "start": 66.0,
+      "end": 67.0,
+      "text": "加一个0什ice加特林"
+    },
+    {
+      "start": 67.0,
+      "end": 68.0,
+      "text": "像什么猫又"
+    },
+    {
+      "start": 68.0,
+      "end": 69.0,
+      "text": "比利你们那些就不要端出来了0"
+    },
+    {
+      "start": 69.0,
+      "end": 70.0,
+      "text": "比利你们那些就不要端出来了《《〕）"
+    },
+    {
+      "start": 70.0,
+      "end": 72.0,
+      "text": "可能很多的柏妮丝你需要启动出来"
+    },
+    {
+      "start": 72.0,
+      "end": 74.0,
+      "text": "然后你如果觉得"
+    },
+    {
+      "start": 74.0,
+      "end": 76.0,
+      "text": "打中间和下面会比较难的话"
+    },
+    {
+      "start": 76.0,
+      "end": 77.0,
+      "text": "来找主播帮忙"
+    },
+    {
+      "start": 80.0,
+      "end": 81.0,
+      "text": "0/6"
+    },
+    {
+      "start": 84.0,
+      "end": 85.0,
+      "text": "徑加成"
+    },
+    {
+      "start": 85.0,
+      "end": 86.0,
+      "text": "0/6"
+    },
+    {
+      "start": 87.0,
+      "end": 88.0,
+      "text": "S0c0 乪動一"
+    },
+    {
+      "start": 90.0,
+      "end": 91.0,
+      "text": "0p0c0"
+    },
+    {
+      "start": 92.0,
+      "end": 93.0,
+      "text": "开局琉音接个弹反出场"
+    },
+    {
+      "start": 93.0,
+      "end": 94.0,
+      "text": "0开局琉音接个弹反出场"
+    },
+    {
+      "start": 94.0,
+      "end": 96.0,
+      "text": "开局琉音接个弹反出场"
+    },
+    {
+      "start": 101.0,
+      "end": 102.0,
+      "text": "0站场伸》、`送客触发小光大招"
+    },
+    {
+      "start": 102.0,
+      "end": 104.0,
+      "text": "琉音站场打失衡，送客触发小光大招"
+    },
+    {
+      "start": 109.0,
+      "end": 110.0,
+      "text": "00:Uff0"
+    },
+    {
+      "start": 140.0,
+      "end": 141.0,
+      "text": "UI:10106255.11"
+    },
+    {
+      "start": 141.0,
+      "end": 142.0,
+      "text": "00《0"
+    },
+    {
+      "start": 144.0,
+      "end": 145.0,
+      "text": "youmost•mostfortthedanceandthe"
+    },
+    {
+      "start": 145.0,
+      "end": 146.0,
+      "text": "you most most for the dance and the youmostmostforthedanceand'tffe•"
+    },
+    {
+      "start": 146.0,
+      "end": 147.0,
+      "text": "youmostmostfOrthedanceandthe"
+    },
+    {
+      "start": 149.0,
+      "end": 150.0,
+      "text": "一」000"
+    },
+    {
+      "start": 167.0,
+      "end": 168.0,
+      "text": "0谷9Z"
+    },
+    {
+      "start": 173.0,
+      "end": 174.0,
+      "text": "OO羽 点．馭到"
+    },
+    {
+      "start": 190.0,
+      "end": 191.0,
+      "text": "STR 3/6"
+    },
+    {
+      "start": 195.0,
+      "end": 196.0,
+      "text": "0/6"
+    },
+    {
+      "start": 210.0,
+      "end": 211.0,
+      "text": "UD10106255d1"
+    },
+    {
+      "start": 211.0,
+      "end": 212.0,
+      "text": "一谷0"
+    },
+    {
+      "start": 230.0,
+      "end": 231.0,
+      "text": "L10102255 od)"
+    },
+    {
+      "start": 231.0,
+      "end": 232.0,
+      "text": "谷00一 皿〗@1亠河"
+    },
+    {
+      "start": 232.0,
+      "end": 233.0,
+      "text": "一动谷一"
+    },
+    {
+      "start": 255.0,
+      "end": 256.0,
+      "text": "UD:1010025611"
+    },
+    {
+      "start": 258.0,
+      "end": 259.0,
+      "text": "谷00"
+    },
+    {
+      "start": 270.0,
+      "end": 271.0,
+      "text": "UD:101062551"
+    },
+    {
+      "start": 282.0,
+      "end": 283.0,
+      "text": "@00g"
+    },
+    {
+      "start": 295.0,
+      "end": 296.0,
+      "text": "UD 10106205 a1"
+    },
+    {
+      "start": 308.0,
+      "end": 309.0,
+      "text": "：吗谷"
+    },
+    {
+      "start": 310.0,
+      "end": 311.0,
+      "text": "00:01:87 点按·取消 @仍们：87"
+    },
+    {
+      "start": 315.0,
+      "end": 316.0,
+      "text": "00:02:32 10100290.11"
+    },
+    {
+      "start": 318.0,
+      "end": 319.0,
+      "text": "吗0恣0"
+    },
+    {
+      "start": 320.0,
+      "end": 321.0,
+      "text": "冫谷丷"
+    },
+    {
+      "start": 347.0,
+      "end": 348.0,
+      "text": "@№囤卜谷@"
+    },
+    {
+      "start": 365.0,
+      "end": 366.0,
+      "text": "STR 5/6"
+    },
+    {
+      "start": 368.0,
+      "end": 369.0,
+      "text": "徑加应"
+    },
+    {
+      "start": 369.0,
+      "end": 370.0,
+      "text": "10》是50，"
+    },
+    {
+      "start": 370.0,
+      "end": 371.0,
+      "text": "0/6"
+    },
+    {
+      "start": 375.0,
+      "end": 376.0,
+      "text": "0/6 属性加成"
+    },
+    {
+      "start": 382.0,
+      "end": 383.0,
+      "text": "动00g 0p0C0"
+    },
+    {
+      "start": 386.0,
+      "end": 387.0,
+      "text": "s00c0"
+    },
+    {
+      "start": 397.0,
+      "end": 398.0,
+      "text": "5p0c0"
+    },
+    {
+      "start": 399.0,
+      "end": 400.0,
+      "text": "@仍们：72"
+    },
+    {
+      "start": 404.0,
+      "end": 405.0,
+      "text": "O们：96"
+    },
+    {
+      "start": 405.0,
+      "end": 406.0,
+      "text": "A3S1"
+    },
+    {
+      "start": 424.0,
+      "end": 425.0,
+      "text": "．乁谷0"
+    },
+    {
+      "start": 426.0,
+      "end": 427.0,
+      "text": "5p0c0"
+    },
+    {
+      "start": 432.0,
+      "end": 433.0,
+      "text": "、过0谷"
+    },
+    {
+      "start": 437.0,
+      "end": 438.0,
+      "text": "谷0一"
+    },
+    {
+      "start": 439.0,
+      "end": 440.0,
+      "text": "000一"
+    },
+    {
+      "start": 460.0,
+      "end": 461.0,
+      "text": "谷0／"
+    },
+    {
+      "start": 464.0,
+      "end": 465.0,
+      "text": "一一000"
+    },
+    {
+      "start": 465.0,
+      "end": 466.0,
+      "text": "ASSIST"
+    },
+    {
+      "start": 471.0,
+      "end": 472.0,
+      "text": "．谷O"
+    },
+    {
+      "start": 491.0,
+      "end": 492.0,
+      "text": "谷飞0"
+    },
+    {
+      "start": 495.0,
+      "end": 496.0,
+      "text": "ASSIST"
+    },
+    {
+      "start": 500.0,
+      "end": 501.0,
+      "text": "，K(谷忑囹蕊@巛"
+    },
+    {
+      "start": 502.0,
+      "end": 503.0,
+      "text": "s00r0"
+    },
+    {
+      "start": 515.0,
+      "end": 516.0,
+      "text": "UD.10106255 .1"
+    },
+    {
+      "start": 523.0,
+      "end": 524.0,
+      "text": "0p0t0"
+    },
+    {
+      "start": 528.0,
+      "end": 529.0,
+      "text": "O02:羽"
+    },
+    {
+      "start": 530.0,
+      "end": 531.0,
+      "text": "00:02:28"
+    }
+  ]
+}

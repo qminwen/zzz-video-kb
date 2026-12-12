@@ -1,0 +1,228 @@
+{
+  "info": {
+    "uploader": "绝区零",
+    "uploader_id": "1636034895",
+    "like_count": 404980,
+    "tags": [
+      "ARPG",
+      "PC",
+      "手游",
+      "新游",
+      "角色PV",
+      "艾莲",
+      "角色展示",
+      "动作游戏",
+      "米哈游",
+      "绝区零"
+    ],
+    "thumbnail": "http://i2.hdslb.com/bfs/archive/76474baf5f0085a3f82f4721a69b7ce47cb9a466.jpg",
+    "description": "时间：星期三下午\n天气：晴天\n「嗯…今天的日程：家庭餐厅？街机厅？书店？还有…」\n……\n……\n……\n「对我的日程有意见？有意见也不采纳…」\n\n艾莲CV\n中：萧清源\n日：若山诗音\n\n—— 欢迎来到新艾利都！——\n▼ 预下载开启\n《绝区零》预下载现已正式开启，7月4日10:00全平台公测，期待与各位绳匠在六分街相见！\nbilibili安卓端：https://www.biligame.com/detail/?id=108434\nbilibiliPC端：https://www.biligame.com/detail/?id=111210\n\n▼ 公测福利资讯\n《绝区零》公测登录即送30抽，体验游戏相关活动，最高累计可领100抽角色券、80抽邦布券，还可获得A级代理人等游戏奖励。",
+    "timestamp": 1719979200,
+    "view_count": 8172856,
+    "comment_count": 15342,
+    "id": "BV1p1421C7RR_p1",
+    "_old_archive_ids": [
+      "bilibili 1555696100_part1"
+    ],
+    "title": "《绝区零》艾莲角色展示 | 制服·剪刀·鲨鱼尾 p01 《绝区零》艾莲角色展示 | 制服·剪刀·鲨鱼尾",
+    "http_headers": {
+      "Referer": "https://www.bilibili.com/video/BV1p1421C7RR/"
+    },
+    "duration": 164.443,
+    "subtitles": {
+      "danmaku": [
+        {
+          "ext": "xml",
+          "url": "https://comment.bilibili.com/1603223201.xml"
+        }
+      ]
+    },
+    "webpage_url": "https://www.bilibili.com/video/BV1p1421C7RR/",
+    "webpage_url_basename": "BV1p1421C7RR",
+    "webpage_url_domain": "bilibili.com",
+    "extractor": "BiliBili",
+    "extractor_key": "BiliBili",
+    "thumbnails": [
+      {
+        "url": "http://i2.hdslb.com/bfs/archive/76474baf5f0085a3f82f4721a69b7ce47cb9a466.jpg",
+        "id": "0"
+      }
+    ],
+    "display_id": "BV1p1421C7RR_p1",
+    "fulltitle": "《绝区零》艾莲角色展示 | 制服·剪刀·鲨鱼尾 p01 《绝区零》艾莲角色展示 | 制服·剪刀·鲨鱼尾",
+    "duration_string": "2:44",
+    "upload_date": "20240703",
+    "epoch": 1796852169,
+    "format": "720P 准高清+30280 - audio only",
+    "format_id": "100024+30280",
+    "ext": "mp4",
+    "protocol": "https+https",
+    "filesize_approx": 10778827,
+    "tbr": 524.38,
+    "width": 1280,
+    "height": 720,
+    "resolution": "1280x720",
+    "fps": 30.0,
+    "dynamic_range": "SDR",
+    "vcodec": "av01.0.00M.10.0.110.01.01.01.0",
+    "vbr": 422.56,
+    "aspect_ratio": 1.78,
+    "acodec": "mp4a.40.2",
+    "abr": 101.82,
+    "_type": "video",
+    "_version": {
+      "version": "2026.12.06",
+      "release_git_head": "7912b5ffb83f2ec6781f7945c295edd493522224",
+      "repository": "yt-dlp/yt-dlp"
+    }
+  },
+  "summary": {
+    "title": "艾莲角色展示（剧情过场片段）",
+    "game": "绝区零",
+    "summary": "本视频为《绝区零》中艾莲角色的剧情展示片段，包含制服、剪刀、鲨鱼尾等视觉元素。内容主要为英文歌曲片段与中文对话场景，涉及角色互动（艾琳、鹿鼻男、梦娜等），讨论店铺开业、冰淇淋回礼及零花钱话题。视频未包含任何关卡步骤、BOSS信息、装备数值或攻略技巧，属于剧情过场动画而非攻略内容。",
+    "chapters": [
+      {
+        "t": "00:00",
+        "title": "英文歌曲片段与咖啡馆场景",
+        "points": [
+          "四位角色身着制服在咖啡馆内互动",
+          "背景可见街道与店铺陈列"
+        ]
+      },
+      {
+        "t": "00:41",
+        "title": "白色单词RUN画面",
+        "points": [
+          "巨大白色英文单词RUN出现",
+          "深色服装角色局部可见"
+        ]
+      },
+      {
+        "t": "01:22",
+        "title": "竖条背景剪影画面",
+        "points": [
+          "白色圆形与黑色剪影组合",
+          "无地图或装备数值信息"
+        ]
+      },
+      {
+        "t": "02:03",
+        "title": "黄昏屋顶剧情对话",
+        "points": [
+          "四名女性角色在黄昏屋顶聚集互动",
+          "涉及艾琳、鹿鼻男、梦娜等角色对话"
+        ]
+      }
+    ],
+    "entities": {
+      "bosses": [],
+      "items": [],
+      "skills": [],
+      "locations": [
+        {
+          "name": "咖啡馆（CAFE）",
+          "detail": "四位角色身着制服在咖啡馆内互动"
+        },
+        {
+          "name": "黄昏屋顶",
+          "detail": "四名女性角色聚集在一起互动"
+        }
+      ]
+    },
+    "build": {
+      "weapons_S": [],
+      "weapons_A": [],
+      "drive_discs": [],
+      "sub_stats": [],
+      "teams": [],
+      "main_stats": {},
+      "panel": ""
+    },
+    "tips": [],
+    "open_questions": [
+      "艾莲的技能机制与战斗定位未在视频中说明",
+      "艾莲的音擎推荐与驱动盘搭配未提及",
+      "角色对话中提到的「艾琳」「鹿鼻男」「梦娜」是否为正式角色名尚不确定",
+      "视频是否后续包含攻略内容（如装备数值、关卡打法）未知"
+    ]
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "Give me a peace sign, say cheese, cause this is my magic spell that makes the camera take your pictures. Flashlights where your sorrows will find shelter. Tomorrow will be a great day to hang out. Even if there are always worries, okay, hide out by your side. Let your outfit uniforms define who we are. Let me get out in shining sunshine. When I try this, I must adjust. While I'm doing all this, what do we do? Please. Hey."
+    },
+    {
+      "start": 60.0,
+      "end": 120.0,
+      "text": "I'll scare you. Give me some space. I won't cut you off. Whenever you need me, whenever you need me, know that I'll find my way. Just like a shark's final play at the U.K. TV, a good guy. And now let me get you. I'm ready to go. She's just a baby. She's just a whisper. In the whisper, I'm sure. Cleaning all the dust. Every day."
+    },
+    {
+      "start": 120.0,
+      "end": 164.37,
+      "text": "哎，艾琳真的在这里啊！鹿鼻男，找到你了。嗯，哎，一会儿都忙。之前聊过的店开业了，你们三个去不就好了。哎，一起去就好玩嘛。搞定。我还没答应呢吧。艾琳，请我吃冰淇淋当回礼嘛。不要，糖是梦娜卖的吧。当然，鹿鼻怎么会有多余的零花钱？哎，别说装我。好了好了，我这里还有，要吃吗？啊。"
+    }
+  ],
+  "frames": [
+    {
+      "t": 0.0,
+      "text": "画面展示《绝区零》游戏场景。四位角色身着制服在咖啡馆（CAFE标识）内互动，背景可见街道与店铺陈列。无地图、装备数值或BOSS信息。右上角显示“绝区零”及Bilibili水印。"
+    },
+    {
+      "t": 41.1,
+      "text": "界面文字：巨大白色英文单词“RUN”。右上角显示“绝区零”及Bilibili标志。画面左侧可见一名深色服装的角色局部，无地图、装备或数值信息。"
+    },
+    {
+      "t": 82.2,
+      "text": "画面为竖条背景，含白色圆形与黑色剪影。右上角文字：绝区零、bilibili。无界面/地图/装备/数值/BOSS信息。"
+    },
+    {
+      "t": 123.3,
+      "text": "画面展示了《绝区零》视频中的剧情场景。背景为黄昏下的屋顶，四名女性角色聚集在一起互动。右上角显示Bilibili水印及“绝区零”字样，无游戏界面或数值信息。"
+    }
+  ],
+  "asr": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "Give me a peace sign, say cheese, cause this is my magic spell that makes the camera take your pictures. Flashlights where your sorrows will find shelter. Tomorrow will be a great day to hang out. Even if there are always worries, okay, hide out by your side. Let your outfit uniforms define who we are. Let me get out in shining sunshine. When I try this, I must adjust. While I'm doing all this, what do we do? Please. Hey."
+    },
+    {
+      "start": 60.0,
+      "end": 120.0,
+      "text": "I'll scare you. Give me some space. I won't cut you off. Whenever you need me, whenever you need me, know that I'll find my way. Just like a shark's final play at the U.K. TV, a good guy. And now let me get you. I'm ready to go. She's just a baby. She's just a whisper. In the whisper, I'm sure. Cleaning all the dust. Every day."
+    },
+    {
+      "start": 120.0,
+      "end": 164.37,
+      "text": "哎，艾琳真的在这里啊！鹿鼻男，找到你了。嗯，哎，一会儿都忙。之前聊过的店开业了，你们三个去不就好了。哎，一起去就好玩嘛。搞定。我还没答应呢吧。艾琳，请我吃冰淇淋当回礼嘛。不要，糖是梦娜卖的吧。当然，鹿鼻怎么会有多余的零花钱？哎，别说装我。好了好了，我这里还有，要吃吗？啊。"
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "text": "CAHE"
+    },
+    {
+      "start": 124.0,
+      "end": 125.0,
+      "text": "丨棚E緶犁"
+    },
+    {
+      "start": 125.0,
+      "end": 126.0,
+      "text": "VICTORIA HOUSEKEEPING GO."
+    },
+    {
+      "start": 135.0,
+      "end": 136.0,
+      "text": "你们会好了"
+    },
+    {
+      "start": 145.0,
+      "end": 146.0,
+      "text": "找迎设台西"
+    }
+  ]
+}

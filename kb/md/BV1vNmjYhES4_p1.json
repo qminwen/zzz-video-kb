@@ -1,0 +1,241 @@
+{
+  "info": {
+    "uploader": "绝区零",
+    "uploader_id": "1636034895",
+    "like_count": 521223,
+    "tags": [
+      "新游",
+      "PV",
+      "手游",
+      "ARPG",
+      "卡吕冬之子",
+      "柏妮思",
+      "绝区零1.2",
+      "火狱骑行",
+      "米哈游",
+      "绝区零"
+    ],
+    "thumbnail": "http://i2.hdslb.com/bfs/archive/403edc689f1d9499edf21cb4b7590f7c495557de.jpg",
+    "description": "「没有什么烦恼是一杯柏妮思特调燃油饮解决不了的！」\n「如果有呢？」\n「那就再来几杯~」\n\n柏妮思CV\n中：葛子瑞\n日：高桥花林\n\n莱特CV\n中：张沛\n日：高桥广树\n\n露西CV\n中：闲踏梧桐\n日：朝井彩加\n\n派派CV\n中：吴哲茹\n日：石见舞菜香\n\n凯撒CV\n中：苏子芜\n日：佐藤利奈\n\n—— 欢迎来到新艾利都！——\n《绝区零》1.2版本「火狱骑行」现已上线！\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210",
+    "timestamp": 1728964800,
+    "view_count": 13097384,
+    "comment_count": 15845,
+    "id": "BV1vNmjYhES4_p1",
+    "_old_archive_ids": [
+      "bilibili 113306236951449_part1"
+    ],
+    "title": "《绝区零》柏妮思角色展示 | 伤心的人来杯特调 p01 《绝区零》柏妮思角色展示 | 伤心的人来杯特调",
+    "http_headers": {
+      "Referer": "https://www.bilibili.com/video/BV1vNmjYhES4/"
+    },
+    "duration": 143.658,
+    "subtitles": {
+      "danmaku": [
+        {
+          "ext": "xml",
+          "url": "https://comment.bilibili.com/26291209655.xml"
+        }
+      ]
+    },
+    "webpage_url": "https://www.bilibili.com/video/BV1vNmjYhES4/",
+    "webpage_url_basename": "BV1vNmjYhES4",
+    "webpage_url_domain": "bilibili.com",
+    "extractor": "BiliBili",
+    "extractor_key": "BiliBili",
+    "thumbnails": [
+      {
+        "url": "http://i2.hdslb.com/bfs/archive/403edc689f1d9499edf21cb4b7590f7c495557de.jpg",
+        "id": "0"
+      }
+    ],
+    "display_id": "BV1vNmjYhES4_p1",
+    "fulltitle": "《绝区零》柏妮思角色展示 | 伤心的人来杯特调 p01 《绝区零》柏妮思角色展示 | 伤心的人来杯特调",
+    "duration_string": "2:23",
+    "upload_date": "20241015",
+    "epoch": 1796849668,
+    "format": "720P 准高清+30280 - audio only",
+    "format_id": "100024+30280",
+    "ext": "mp4",
+    "protocol": "https+https",
+    "filesize_approx": 9842979,
+    "tbr": 548.134,
+    "width": 1280,
+    "height": 720,
+    "resolution": "1280x720",
+    "fps": 30.0,
+    "dynamic_range": "SDR",
+    "vcodec": "av01.0.00M.10.0.110.01.01.01.0",
+    "vbr": 350.244,
+    "aspect_ratio": 1.78,
+    "acodec": "mp4a.40.2",
+    "abr": 197.89,
+    "_type": "video",
+    "_version": {
+      "version": "2026.12.06",
+      "release_git_head": "7912b5ffb83f2ec6781f7945c295edd493522224",
+      "repository": "yt-dlp/yt-dlp"
+    }
+  },
+  "summary": {
+    "title": "柏妮思角色展示（非攻略内容）",
+    "game": "绝区零",
+    "summary": "该视频为柏妮思角色展示片段，包含酒吧场景对话、燃烧操作指令节奏提示及NPC搬运剧情。无明确关卡名、装备数值或步骤化攻略信息，属于剧情/角色展示类内容而非实操攻略。画面展示了金发双马尾戴红墨镜的角色、黄色发光能量特效及夜晚街道场景。",
+    "chapters": [
+      {
+        "t": "00:00",
+        "title": "酒吧场景与燃烧机制暗示",
+        "points": [
+          "角色在酒吧场景中涉及饮品、零食和火焰话题",
+          "字幕提示「叹气会把最棒的燃油饮变成遗憾的味道」"
+        ]
+      },
+      {
+        "t": "01:00",
+        "title": "反复燃烧操作指令",
+        "points": [
+          "出现「burn it」指令配合倒数3-2-1触发火焰效果",
+          "可能对应游戏中点燃/焚烧步骤的节奏提示"
+        ]
+      },
+      {
+        "t": "02:00",
+        "title": "柏妮思剧情对话",
+        "points": [
+          "角色伯尼斯睡在吧台上，需将其带回房间",
+          "提到「口水」可能是某种液体残留或特殊状态标记"
+        ]
+      }
+    ],
+    "entities": {
+      "bosses": [],
+      "items": [
+        {
+          "name": "燃油饮",
+          "detail": "酒吧饮品，与燃烧机制相关"
+        },
+        {
+          "name": "黄色圆柱形容器",
+          "detail": "角色手持道具，背景货架上摆放瓶子"
+        }
+      ],
+      "skills": [
+        {
+          "name": "燃烧（burn it）",
+          "detail": "反复执行点燃操作，配合倒数节奏触发火焰效果"
+        }
+      ],
+      "locations": [
+        {
+          "name": "酒吧",
+          "detail": "货架摆放瓶子和盒子，角色在此场景互动"
+        },
+        {
+          "name": "夜晚街道",
+          "detail": "霓虹灯招牌背景下的动态场景"
+        }
+      ]
+    },
+    "build": {
+      "weapons_S": [],
+      "weapons_A": [],
+      "drive_discs": [],
+      "sub_stats": [],
+      "teams": [],
+      "main_stats": {},
+      "panel": ""
+    },
+    "tips": [
+      "该视频不含攻略信息，仅为角色展示与剧情片段"
+    ],
+    "open_questions": [
+      "柏妮思的技能机制具体数值未说明",
+      "燃烧操作的实际游戏效果未明确",
+      "音擎、驱动盘、配队等装备信息完全缺失",
+      "NPC搬运任务的关卡位置未给出"
+    ]
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "给我一杯最好的。好嘞，你知道吗？叹气会把最棒的燃油饮变成遗憾的味道。在喝之前，我们得先处理一下你的烦。A drink, some snacks, or a little flames. Hotels, mixers, eyes, snacks, real nice. Soda's all mixed dry. I'm lit, you can deny. Wherever you want, wherever you need, so could you never ever want to leave. Anything that you desire. Set it on fire. I'll make the span your daddy's all the way. That's my desire."
+    },
+    {
+      "start": 60.0,
+      "end": 120.0,
+      "text": "You know the reason why you like to sing. Three, two, one, fire! Burn it, burn it, burn it, burn it, burn it, burn it, burn it. Go, go. Burn it, burn it, burn it, burn it. A little flames. Burn it, burn it, burn it, burn it, burn it, burn it. Go, go, go. Burn it, burn it, burn it, burn it. A little flames. Burn it, burn it, burn it, burn it. A little flames."
+    },
+    {
+      "start": 120.0,
+      "end": 143.59,
+      "text": "啊，这是。伯尼斯怎么又睡在吧台上？估计又是陪哪个朋友聊通宵了吧。真是的，来搭把手，把他带回房间里。等一下，注意口水，口水。"
+    }
+  ],
+  "frames": [
+    {
+      "t": 0.0,
+      "text": "界面：Bilibili视频画面，右上角显示“绝区零”。\n角色：穿着红黑服装的角色，手持黄色圆柱形容器。\n背景：货架上摆放着瓶子和盒子。\n文字：底部字幕显示“叹气会把最棒的燃油饮变成遗憾的味道”。"
+    },
+    {
+      "t": 35.9,
+      "text": "画面展示《绝区零》角色，金发双马尾戴红墨镜。周围环绕黄色发光能量特效。右上角显示Bilibili水印。无界面UI、地图、装备数值或文字信息。"
+    },
+    {
+      "t": 71.8,
+      "text": "画面展示了《绝区零》游戏中的多个角色在夜晚街道上的动态场景。背景包含霓虹灯招牌，右上角显示“绝区零”水印及Bilibili标志。无界面UI、数值或装备信息可见。"
+    },
+    {
+      "t": 107.7,
+      "text": "1. 界面：黑屏背景，右上角显示“绝区零”及bilibili标志。\n2. 文字：画面下方显示“估计又是陪哪个朋友聊通宵了吧”。\n3. 无地图、装备、数值或BOSS信息。"
+    }
+  ],
+  "asr": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "给我一杯最好的。好嘞，你知道吗？叹气会把最棒的燃油饮变成遗憾的味道。在喝之前，我们得先处理一下你的烦。A drink, some snacks, or a little flames. Hotels, mixers, eyes, snacks, real nice. Soda's all mixed dry. I'm lit, you can deny. Wherever you want, wherever you need, so could you never ever want to leave. Anything that you desire. Set it on fire. I'll make the span your daddy's all the way. That's my desire."
+    },
+    {
+      "start": 60.0,
+      "end": 120.0,
+      "text": "You know the reason why you like to sing. Three, two, one, fire! Burn it, burn it, burn it, burn it, burn it, burn it, burn it. Go, go. Burn it, burn it, burn it, burn it. A little flames. Burn it, burn it, burn it, burn it, burn it, burn it. Go, go, go. Burn it, burn it, burn it, burn it. A little flames. Burn it, burn it, burn it, burn it. A little flames."
+    },
+    {
+      "start": 120.0,
+      "end": 143.59,
+      "text": "啊，这是。伯尼斯怎么又睡在吧台上？估计又是陪哪个朋友聊通宵了吧。真是的，来搭把手，把他带回房间里。等一下，注意口水，口水。"
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "物妈日"
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "会托最释的燃油认妥成遗德品财"
+    },
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "text": "住啊之前"
+    },
+    {
+      "start": 110.0,
+      "end": 111.0,
+      "text": "可以陋了…"
+    },
+    {
+      "start": 125.0,
+      "end": 126.0,
+      "text": "柏妮怎怎么又睡往吧古这"
+    },
+    {
+      "start": 130.0,
+      "end": 131.0,
+      "text": "未拾把"
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "info": {
+    "uploader": "缇w",
+    "uploader_id": "488268815",
+    "like_count": 29342,
+    "tags": [
+      "发现《Lucky Strike》",
+      "绝区零UP主激励计划",
+      "游戏",
+      "式舆防卫战",
+      "11号",
+      "加强",
+      "2.5",
+      "必剪创作"
+    ],
+    "thumbnail": "http://i2.hdslb.com/bfs/archive/ebbce96bbf3a40a2e71dfea96e0b7ee25f6473e5.jpg",
+    "description": "配装不是最合适的，带妮可的话五号位带攻击伤害更高（）不过懒得重凹了\n如果黄光多给一点的话应该可以三万四五那样。",
+    "timestamp": 1767086137,
+    "view_count": 479736,
+    "comment_count": 1305,
+    "id": "BV1DPvYBaE73",
+    "_old_archive_ids": [
+      "bilibili 115807736629562_part1"
+    ],
+    "title": "【绝区零】11号：我变强了，但是脑袋怎么亮亮的？1限金3w2新防卫战",
+    "http_headers": {
+      "Referer": "https://www.bilibili.com/video/BV1DPvYBaE73/"
+    },
+    "duration": 198.133,
+    "subtitles": {
+      "danmaku": [
+        {
+          "ext": "xml",
+          "url": "https://comment.bilibili.com/35076181102.xml"
+        }
+      ]
+    },
+    "webpage_url": "https://www.bilibili.com/video/BV1DPvYBaE73/",
+    "webpage_url_basename": "BV1DPvYBaE73",
+    "webpage_url_domain": "bilibili.com",
+    "extractor": "BiliBili",
+    "extractor_key": "BiliBili",
+    "thumbnails": [
+      {
+        "url": "http://i2.hdslb.com/bfs/archive/ebbce96bbf3a40a2e71dfea96e0b7ee25f6473e5.jpg",
+        "id": "0"
+      }
+    ],
+    "display_id": "BV1DPvYBaE73",
+    "fulltitle": "【绝区零】11号：我变强了，但是脑袋怎么亮亮的？1限金3w2新防卫战",
+    "duration_string": "3:18",
+    "upload_date": "20251230",
+    "epoch": 1796858710,
+    "format": "720P 准高清+30280 - audio only",
+    "format_id": "100024+30280",
+    "ext": "mp4",
+    "protocol": "https+https",
+    "filesize_approx": 31317544,
+    "tbr": 1264.506,
+    "width": 1280,
+    "height": 720,
+    "resolution": "1280x720",
+    "fps": 30.0,
+    "dynamic_range": "SDR",
+    "vcodec": "av01.0.00M.10.0.110.01.01.01.0",
+    "vbr": 1096.51,
+    "aspect_ratio": 1.78,
+    "acodec": "mp4a.40.2",
+    "abr": 167.996,
+    "_type": "video",
+    "_version": {
+      "version": "2026.12.06",
+      "release_git_head": "7912b5ffb83f2ec6781f7945c295edd493522224",
+      "repository": "yt-dlp/yt-dlp"
+    }
+  },
+  "summary": {
+    "title": "绝区零11号防卫战实机战斗画面",
+    "game": "绝区零",
+    "summary": "视频展示11号角色在新防卫战中的实机战斗画面，包含得分系统、伤害数值与技能按键操作。素材中未提供具体攻略要点、装备推荐或配队信息，仅有战斗界面数值与操作按键的视觉记录。",
+    "chapters": [
+      {
+        "t": "00:00",
+        "title": "开场战斗画面",
+        "points": [
+          "得分2189pts，当前得分(x5.0) 503/8000",
+          "伤害数值3603、3971可见",
+          "技能按键图标Q、4、3、E、Space"
+        ]
+      },
+      {
+        "t": "00:49",
+        "title": "中段战斗与得分累积",
+        "points": [
+          "血量3534/10945，得分58",
+          "当前得分(x5.0) 12881/16000",
+          "伤害数字3008、10026、3088、6111"
+        ]
+      },
+      {
+        "t": "01:39",
+        "title": "房间评分达标",
+        "points": [
+          "血量3534/18945，数值22",
+          "本房间评分达到25000分 1/1",
+          "得分(x2.5) 25370/25000"
+        ]
+      },
+      {
+        "t": "02:28",
+        "title": "调查完成结算画面",
+        "points": [
+          "橙黄色数字491036",
+          "显示INVESTIGATION COMPLETE",
+          "无装备或BOSS信息"
+        ]
+      }
+    ],
+    "entities": {
+      "bosses": [],
+      "items": [],
+      "skills": [
+        {
+          "name": "Q技能",
+          "detail": "出现在按键图标中"
+        },
+        {
+          "name": "E技能",
+          "detail": "出现在按键图标中"
+        },
+        {
+          "name": "Space键",
+          "detail": "出现在按键图标中"
+        }
+      ],
+      "locations": [
+        {
+          "name": "新防卫战房间",
+          "detail": "工业风格平台场景"
+        }
+      ]
+    },
+    "build": {
+      "weapons_S": [],
+      "weapons_A": [],
+      "drive_discs": [],
+      "sub_stats": [],
+      "teams": [
+        "11号（未提及完整配队）"
+      ],
+      "main_stats": {},
+      "panel": "血量3534/18945，伤害数值约3008-10026"
+    },
+    "tips": [
+      "防卫战得分系统需达到房间评分上限（如25000分）才算完成",
+      "得分倍率随累计分数变化（x5.0→x2.5）"
+    ],
+    "open_questions": [
+      "未提及具体音擎推荐与驱动盘搭配",
+      "未说明11号完整配队三名角色分工",
+      "未给出毕业面板数值（攻击、暴击率、暴伤等）",
+      "BOSS名称与关卡机制未在素材中明确",
+      "技能按键对应的具体技能名未说明"
+    ]
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "You're such an innovator. I get you in. You're saying yes, sir. Yes, sir. You're such an innovator. You want this game. Take it over. That's her. That's her. I can't wait another minute. I can sing. Drink. Look, just give him. You're part of rockin'. You keep me up all night. One in a million. My lucky star. Got me so hard. Just take it. But she got me. She got me. She got me. Clap me inside. You keep me up all night. This is what it sounds like. My lucky star. My lucky star. You keep me up all night. One in a million. My lucky star."
+    },
+    {
+      "start": 60.0,
+      "end": 120.0,
+      "text": "Right, stuck in a rainbow. She put me through the sky, and I don't wanna go down, go down. Just let up, feel you let up. We're heading fantasy. She makes me wanna ride now, ride now. I've been waiting another minute. I can't think the look she's giving. You better back and get me up all night. One in a million, my lucky star. Got me so high that she got me. She got me, she got me, she got me. I'm in love. She got me up all night. This is what it sounds like. Be my star, my lucky star. I got you. Get me up all night. One in a million, my lucky star. You're taking on my pain away. I got you."
+    },
+    {
+      "start": 120.0,
+      "end": 180.0,
+      "text": "请进，回转。您好，这里是您的。我要微笑，火箭，庆祝。"
+    },
+    {
+      "start": 180.0,
+      "end": 198.09,
+      "text": "Rocking, rocking, you pick me up all night. One in a million."
+    }
+  ],
+  "frames": [
+    {
+      "t": 0.0,
+      "text": "界面显示得分2189pts及当前得分(x5.0) 503/8000。画面中有大量伤害数值（如3603、3971）。右下角可见技能按键图标（Q、4、3、E、Space）。角色正在战斗，伴有光效与紫色护盾。"
+    },
+    {
+      "t": 49.5,
+      "text": "- **界面**：左上角血量 3534/10945，右上角得分 58。右侧显示当前得分 (x5.0) 12881/16000，计时器 00:04:05。右下角按键图标为 Q、C、E、Space。\n- **数值**：画面中央显示伤害数字 3008、10026、3088、6111。左侧显示分数 0609 PTS。\n- **场景**：角色在工业风格平台上进行战斗，伴随光效特效。"
+    },
+    {
+      "t": 99.1,
+      "text": "- **界面**：左上角色血量3534/18945，右上角数值22。右下角按键图标(C, J, E, Space)。\n- **数值**：左侧显示“2470pts”；中间伤害数字(2912、1681等)；右侧得分信息(x2.5 25370/25000)。\n- **文字**：提示“本房间评分达到25000分 1/1”。"
+    },
+    {
+      "t": 148.6,
+      "text": "画面显示橙黄色数字“491036”及白色英文文字“INVESTIGATION COMPLETE”。右上角标有“缇w bilibili”，右下角显示UID: 1108341。无界面、地图、装备或BOSS信息。"
+    }
+  ],
+  "asr": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "You're such an innovator. I get you in. You're saying yes, sir. Yes, sir. You're such an innovator. You want this game. Take it over. That's her. That's her. I can't wait another minute. I can sing. Drink. Look, just give him. You're part of rockin'. You keep me up all night. One in a million. My lucky star. Got me so hard. Just take it. But she got me. She got me. She got me. Clap me inside. You keep me up all night. This is what it sounds like. My lucky star. My lucky star. You keep me up all night. One in a million. My lucky star."
+    },
+    {
+      "start": 60.0,
+      "end": 120.0,
+      "text": "Right, stuck in a rainbow. She put me through the sky, and I don't wanna go down, go down. Just let up, feel you let up. We're heading fantasy. She makes me wanna ride now, ride now. I've been waiting another minute. I can't think the look she's giving. You better back and get me up all night. One in a million, my lucky star. Got me so high that she got me. She got me, she got me, she got me. I'm in love. She got me up all night. This is what it sounds like. Be my star, my lucky star. I got you. Get me up all night. One in a million, my lucky star. You're taking on my pain away. I got you."
+    },
+    {
+      "start": 120.0,
+      "end": 180.0,
+      "text": "请进，回转。您好，这里是您的。我要微笑，火箭，庆祝。"
+    },
+    {
+      "start": 180.0,
+      "end": 198.09,
+      "text": "Rocking, rocking, you pick me up all night. One in a million."
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "text": "@》的《辶乪河"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "00一訌"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "UD 10024 d"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "0．0"
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "U 11004d"
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "UD 10"
+    },
+    {
+      "start": 27.0,
+      "end": 28.0,
+      "text": "羽：羽：羽"
+    },
+    {
+      "start": 33.0,
+      "end": 34.0,
+      "text": "Sp“0"
+    },
+    {
+      "start": 38.0,
+      "end": 39.0,
+      "text": "@O：们：49"
+    },
+    {
+      "start": 40.0,
+      "end": 41.0,
+      "text": "00:02:15 UD 1100s4 ad"
+    },
+    {
+      "start": 58.0,
+      "end": 64.0,
+      "text": "0．0"
+    },
+    {
+      "start": 65.0,
+      "end": 66.0,
+      "text": "130 d"
+    },
+    {
+      "start": 66.0,
+      "end": 67.0,
+      "text": "00一。i"
+    },
+    {
+      "start": 67.0,
+      "end": 68.0,
+      "text": "0．0"
+    },
+    {
+      "start": 70.0,
+      "end": 71.0,
+      "text": "UD: 100 a"
+    },
+    {
+      "start": 77.0,
+      "end": 78.0,
+      "text": "0．0"
+    },
+    {
+      "start": 80.0,
+      "end": 81.0,
+      "text": "UD:1100834111"
+    },
+    {
+      "start": 86.0,
+      "end": 87.0,
+      "text": "0．《0"
+    },
+    {
+      "start": 104.0,
+      "end": 105.0,
+      "text": "0》一阉奴"
+    },
+    {
+      "start": 114.0,
+      "end": 115.0,
+      "text": "0一氙"
+    },
+    {
+      "start": 117.0,
+      "end": 118.0,
+      "text": "0》1一河"
+    },
+    {
+      "start": 124.0,
+      "end": 125.0,
+      "text": "0四刃河"
+    },
+    {
+      "start": 139.0,
+      "end": 140.0,
+      "text": "0《．0"
+    },
+    {
+      "start": 140.0,
+      "end": 141.0,
+      "text": "UD: 11000s41 a0l"
+    },
+    {
+      "start": 145.0,
+      "end": 146.0,
+      "text": "UD 11004 ad"
+    },
+    {
+      "start": 154.0,
+      "end": 155.0,
+      "text": "426435g"
+    },
+    {
+      "start": 155.0,
+      "end": 156.0,
+      "text": "00:02:27 UD.100341."
+    },
+    {
+      "start": 165.0,
+      "end": 166.0,
+      "text": "0ID:10000 1"
+    },
+    {
+      "start": 180.0,
+      "end": 181.0,
+      "text": "键卸下"
+    },
+    {
+      "start": 182.0,
+      "end": 183.0,
+      "text": "00徑加"
+    },
+    {
+      "start": 185.0,
+      "end": 186.0,
+      "text": "STR1/6"
+    },
+    {
+      "start": 190.0,
+      "end": 191.0,
+      "text": "STR 1/6"
+    },
+    {
+      "start": 195.0,
+      "end": 196.0,
+      "text": "键卸下"
+    }
+  ]
+}

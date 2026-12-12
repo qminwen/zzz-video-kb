@@ -1,0 +1,445 @@
+{
+  "info": {
+    "uploader": "水草之锅",
+    "uploader_id": "1756016547",
+    "like_count": 77046,
+    "tags": [
+      "发现《Die For You (为你而战)》",
+      "绝区零UP主激励计划",
+      "星见雅",
+      "危局强袭战",
+      "仪玄",
+      "雨果",
+      "竞速",
+      "速杀",
+      "琉音",
+      "凹分",
+      "顶分"
+    ],
+    "thumbnail": "http://i2.hdslb.com/bfs/archive/1b586b02cf12c08fb6d1429a84a6e7fe44c79e60.jpg",
+    "description": "因为没参赛所以没往极致分凹，讲究流程没啥失误差不多就行了。总分保底还能提4-7秒，除非有更逆天的新流程。\n\n雨果这间雨果最后能省一个E决算的伤害直接打两个连携收尾的话应该是刚好58-59秒左右的，不然就是普攻 蓄能量63-64秒左右撑死了。能量卡的很死，我这伤害已经很高了除非刚好有全中大公鸡+爆伤的盘子降暴率用命凹感觉可以。保底能提1秒\n\n雅这间这个流程是保底57的，起手一般开1-2枪就行了然后合轴跟快支都可以再快一点，也有人已经出55秒顶分了。极致能提3秒\n\n仪玄这间顶分应该在57-59左右，流程上比较关键的瑕疵是第二次失衡前没有把仪玄的大给提前搓满，然后出失衡那卢西娅大招后接快支跟仪玄补闪能也慢了有1秒。能提1-3秒",
+    "timestamp": 1765699182,
+    "view_count": 737321,
+    "comment_count": 2250,
+    "id": "BV1enmvBkERv",
+    "_old_archive_ids": [
+      "bilibili 115716837672043_part1"
+    ],
+    "title": "绝区零人皇步！？雨果2秒光速进失衡！？！？2.4危局强袭战v3全间速杀！！！总用时3分02秒，极致可凹3分钟内。",
+    "http_headers": {
+      "Referer": "https://www.bilibili.com/video/BV1enmvBkERv/"
+    },
+    "duration": 280.383,
+    "chapters": [
+      {
+        "title": "琉莱果64s叶师兄",
+        "start_time": 0,
+        "end_time": 99
+      },
+      {
+        "title": " 卢仪橘60s猎手",
+        "start_time": 99,
+        "end_time": 195
+      },
+      {
+        "title": "雅扳耀58s牲鬼",
+        "start_time": 195,
+        "end_time": 281
+      }
+    ],
+    "subtitles": {
+      "danmaku": [
+        {
+          "ext": "xml",
+          "url": "https://comment.bilibili.com/34731262096.xml"
+        }
+      ]
+    },
+    "webpage_url": "https://www.bilibili.com/video/BV1enmvBkERv/",
+    "webpage_url_basename": "BV1enmvBkERv",
+    "webpage_url_domain": "bilibili.com",
+    "extractor": "BiliBili",
+    "extractor_key": "BiliBili",
+    "thumbnails": [
+      {
+        "url": "http://i2.hdslb.com/bfs/archive/1b586b02cf12c08fb6d1429a84a6e7fe44c79e60.jpg",
+        "id": "0"
+      }
+    ],
+    "display_id": "BV1enmvBkERv",
+    "fulltitle": "绝区零人皇步！？雨果2秒光速进失衡！？！？2.4危局强袭战v3全间速杀！！！总用时3分02秒，极致可凹3分钟内。",
+    "duration_string": "4:40",
+    "upload_date": "20251214",
+    "epoch": 1796857190,
+    "format": "720P 准高清+30280 - audio only",
+    "format_id": "100024+30280",
+    "ext": "mp4",
+    "protocol": "https+https",
+    "filesize_approx": 48072225,
+    "tbr": 1371.616,
+    "width": 1280,
+    "height": 720,
+    "resolution": "1280x720",
+    "fps": 30.003,
+    "dynamic_range": "SDR",
+    "vcodec": "av01.0.00M.10.0.110.01.01.01.0",
+    "vbr": 1162.531,
+    "aspect_ratio": 1.78,
+    "acodec": "mp4a.40.2",
+    "abr": 209.085,
+    "_type": "video",
+    "_version": {
+      "version": "2026.12.06",
+      "release_git_head": "7912b5ffb83f2ec6781f7945c295edd493522224",
+      "repository": "yt-dlp/yt-dlp"
+    }
+  },
+  "summary": {
+    "title": "绝区零危局强袭战v3速杀攻略",
+    "game": "绝区零",
+    "summary": "视频展示绝区零2.4危局强袭战v3全间速杀流程，总用时约3分02秒。画面中可见各关卡得分、剩余时间、伤害数值及按键操作提示（Q/C/E/Space等），但未给出具体攻略步骤或装备推荐。语音转写内容为歌词片段，非有效攻略信息。",
+    "chapters": [
+      {
+        "t": "00:00",
+        "title": "首间战斗展示",
+        "points": [
+          "得分25044/20000达标",
+          "伤害数值1926、1219、3504",
+          "按键提示E和Space"
+        ]
+      },
+      {
+        "t": "01:10",
+        "title": "第二间战斗展示",
+        "points": [
+          "得分12/6000，剩余时间28.58秒",
+          "伤害数值70、5伴随紫色光效",
+          "按键提示Q/C/E/Space"
+        ]
+      },
+      {
+        "t": "02:20",
+        "title": "第三间战斗展示",
+        "points": [
+          "得分46639/20000达标",
+          "伤害数值8477、3156、461",
+          "攻击带红色翅膀的敌人"
+        ]
+      },
+      {
+        "t": "03:30",
+        "title": "最终间战斗展示",
+        "points": [
+          "得分28920/20000达标",
+          "伤害数值2547、90857",
+          "攻击巨大敌人血量785"
+        ]
+      }
+    ],
+    "entities": {
+      "bosses": [
+        {
+          "name": "",
+          "detail": ""
+        }
+      ],
+      "items": [
+        {
+          "name": "",
+          "detail": ""
+        }
+      ],
+      "skills": [
+        {
+          "name": "",
+          "detail": ""
+        }
+      ],
+      "locations": [
+        {
+          "name": "危局强袭战v3",
+          "detail": "2.4版本危局强袭战关卡"
+        }
+      ]
+    },
+    "build": {
+      "weapons_S": [],
+      "weapons_A": [],
+      "drive_discs": [],
+      "sub_stats": [],
+      "teams": [],
+      "main_stats": {},
+      "panel": ""
+    },
+    "tips": [
+      "按键操作涉及Q/C/E/Space/J等键位",
+      "各间需在时限内达到目标分数（首间20000、第二间6000）"
+    ],
+    "open_questions": [
+      "具体角色与配队未说明",
+      "音擎与驱动盘推荐未提及",
+      "Boss名称与机制未给出",
+      "速杀具体操作步骤与连招未说明",
+      "语音转写为歌词片段，可能非正确攻略内容"
+    ]
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "Wishing there was something left to lose. This could be the day I die for you. What do you see before it's over? Blinding flashes getting closer. Wish that I had something left to lose. This could be the day I die for you. This could be the day I die for you. This could be the day. Everything I know, everything I hold tight. Wanna let it go, wanna make a mile fly."
+    },
+    {
+      "start": 60.0,
+      "end": 120.0,
+      "text": "When I'm in control, when I'm out of my mind, when I gotta live, when I gotta die, gotta die. Everything I know, everything I hold tight. When to let it go, when to make a more fight. When I'm in control, when I'm out of my mind, when I gotta live, when I gotta die. This could be the day I die. This could be the day I die. When did you not get your vibe?原因を言い去ってそう関係が無くつこがい僕ばかり切り捨てた。何かのために気づけるなら間違った。正義を歌って。"
+    },
+    {
+      "start": 120.0,
+      "end": 180.0,
+      "text": "いる。誰が決めつけた世界を壊すには長い時間がかかるけど残酷な期待にどう答えればいいんだろうわからない傷つき傷つけたくて辛いを捨てない生きるとも無理でもない僕は楽になってしまいで十分なすべて。"
+    },
+    {
+      "start": 180.0,
+      "end": 240.0,
+      "text": "消えちゃうんだ全て。認めてた臆病な過去わからない。何に壊れてた後ろのチブが現実を今に。ぶつスいつもの空を描いたここはきっと儚い心。見てしまう。"
+    },
+    {
+      "start": 240.0,
+      "end": 280.38,
+      "text": "夢で高く跳んだ体はどんなまとっても振り払った空眠る小さなオーマイ広がり出して気づく弱い私君がいっぱい冷たい世界強く入れて長い夢見る心はそう永遠で"
+    }
+  ],
+  "frames": [
+    {
+      "t": 0.0,
+      "text": "界面显示得分25044/20000，剩余时间00:02:35。画面中爆炸特效伴随伤害数值1926、1219及3504。右下角技能栏显示按键E和Space。左上角提示需在时限内达到20000分。"
+    },
+    {
+      "t": 70.1,
+      "text": "- **界面数值**：得分12/6000，剩余时间00:28.58，左上角显示140 PTS。\n- **战斗画面**：角色正在攻击怪物（伤害显示70、5），伴随紫色光效。\n- **按键提示**：右下角显示Q、C、E、Space键位图标。"
+    },
+    {
+      "t": 140.2,
+      "text": "画面显示战斗场景，伤害数值为8477、3156、461。得分显示46639/20000，左上角分数3342pts。右下角可见按键图标：Q、C、E、Space。角色正在攻击带有红色翅膀的敌人。"
+    },
+    {
+      "t": 210.3,
+      "text": "界面显示得分28920/20000，倒计时00:02:19。角色正在攻击巨大敌人（血量785），伤害数值显示2547、90857等。右下角可见按键图标Q、C、J、E、Space。左上角有水印“水章之”。"
+    }
+  ],
+  "asr": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "Wishing there was something left to lose. This could be the day I die for you. What do you see before it's over? Blinding flashes getting closer. Wish that I had something left to lose. This could be the day I die for you. This could be the day I die for you. This could be the day. Everything I know, everything I hold tight. Wanna let it go, wanna make a mile fly."
+    },
+    {
+      "start": 60.0,
+      "end": 120.0,
+      "text": "When I'm in control, when I'm out of my mind, when I gotta live, when I gotta die, gotta die. Everything I know, everything I hold tight. When to let it go, when to make a more fight. When I'm in control, when I'm out of my mind, when I gotta live, when I gotta die. This could be the day I die. This could be the day I die. When did you not get your vibe?原因を言い去ってそう関係が無くつこがい僕ばかり切り捨てた。何かのために気づけるなら間違った。正義を歌って。"
+    },
+    {
+      "start": 120.0,
+      "end": 180.0,
+      "text": "いる。誰が決めつけた世界を壊すには長い時間がかかるけど残酷な期待にどう答えればいいんだろうわからない傷つき傷つけたくて辛いを捨てない生きるとも無理でもない僕は楽になってしまいで十分なすべて。"
+    },
+    {
+      "start": 180.0,
+      "end": 240.0,
+      "text": "消えちゃうんだ全て。認めてた臆病な過去わからない。何に壊れてた後ろのチブが現実を今に。ぶつスいつもの空を描いたここはきっと儚い心。見てしまう。"
+    },
+    {
+      "start": 240.0,
+      "end": 280.38,
+      "text": "夢で高く跳んだ体はどんなまとっても振り払った空眠る小さなオーマイ広がり出して気づく弱い私君がいっぱい冷たい世界強く入れて長い夢見る心はそう永遠で"
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "UD: 1000570823.0l"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "-000"
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "0.3"
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "00g"
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "UD: 1000570023.0l"
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "text": "谷0丿"
+    },
+    {
+      "start": 42.0,
+      "end": 43.0,
+      "text": "O@恝研巧"
+    },
+    {
+      "start": 45.0,
+      "end": 46.0,
+      "text": "00:00:00 羽：羽：羽"
+    },
+    {
+      "start": 49.0,
+      "end": 50.0,
+      "text": "3p0c0"
+    },
+    {
+      "start": 50.0,
+      "end": 51.0,
+      "text": "00@"
+    },
+    {
+      "start": 53.0,
+      "end": 54.0,
+      "text": "O们：40"
+    },
+    {
+      "start": 54.0,
+      "end": 55.0,
+      "text": "羽：羽：45"
+    },
+    {
+      "start": 57.0,
+      "end": 58.0,
+      "text": "羽2：12"
+    },
+    {
+      "start": 65.0,
+      "end": 66.0,
+      "text": "00:00:00 OO:OC:OO"
+    },
+    {
+      "start": 75.0,
+      "end": 76.0,
+      "text": "JID：1000570023"
+    },
+    {
+      "start": 103.0,
+      "end": 104.0,
+      "text": "0整谷冒囹r@的"
+    },
+    {
+      "start": 105.0,
+      "end": 106.0,
+      "text": "UDe 1000570823 .1"
+    },
+    {
+      "start": 111.0,
+      "end": 112.0,
+      "text": "0谷00 ，．786廴"
+    },
+    {
+      "start": 112.0,
+      "end": 113.0,
+      "text": "000事"
+    },
+    {
+      "start": 118.0,
+      "end": 119.0,
+      "text": "3p0e"
+    },
+    {
+      "start": 135.0,
+      "end": 136.0,
+      "text": "00:01:63"
+    },
+    {
+      "start": 144.0,
+      "end": 145.0,
+      "text": "．谷C"
+    },
+    {
+      "start": 147.0,
+      "end": 148.0,
+      "text": "割戔一"
+    },
+    {
+      "start": 167.0,
+      "end": 168.0,
+      "text": "4：巧 ga5!!"
+    },
+    {
+      "start": 171.0,
+      "end": 172.0,
+      "text": "谷00、"
+    },
+    {
+      "start": 204.0,
+      "end": 205.0,
+      "text": "0“．0"
+    },
+    {
+      "start": 208.0,
+      "end": 209.0,
+      "text": "0．0"
+    },
+    {
+      "start": 214.0,
+      "end": 215.0,
+      "text": "0，．0"
+    },
+    {
+      "start": 215.0,
+      "end": 216.0,
+      "text": "0谷0 0．0"
+    },
+    {
+      "start": 230.0,
+      "end": 231.0,
+      "text": "ID:1000579023.1"
+    },
+    {
+      "start": 238.0,
+      "end": 239.0,
+      "text": "0．0"
+    },
+    {
+      "start": 245.0,
+      "end": 246.0,
+      "text": "00:02:33"
+    },
+    {
+      "start": 246.0,
+      "end": 247.0,
+      "text": "O：芻"
+    },
+    {
+      "start": 247.0,
+      "end": 248.0,
+      "text": "羽：羽：羽"
+    },
+    {
+      "start": 250.0,
+      "end": 251.0,
+      "text": "Uo: 10bte poa adl"
+    },
+    {
+      "start": 255.0,
+      "end": 256.0,
+      "text": "ASSIS"
+    },
+    {
+      "start": 270.0,
+      "end": 271.0,
+      "text": "ASSISI"
+    }
+  ]
+}

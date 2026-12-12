@@ -1,0 +1,194 @@
+{
+  "info": {
+    "uploader": "绝区零",
+    "uploader_id": "1636034895",
+    "like_count": 332163,
+    "tags": [
+      "PC",
+      "手游",
+      "ARPG",
+      "绝区零橘福福",
+      "云霞同归处",
+      "绝区零周年庆典",
+      "角色展示",
+      "米哈游",
+      "绝区零"
+    ],
+    "thumbnail": "http://i2.hdslb.com/bfs/archive/e2516ecb5a3469c9202e11e8cb83af769c9f5d67.jpg",
+    "description": "云岿山上有猛虎，神通广大会武功。\n德隆望重大师姐，行侠仗义好威风。\n\n「师姐好！」\n「师姐好！」\n「师姐好！」\n「师姐好！」\n「师姐好…可爱！」\n\n「…老虎不发威，别当我是橘猫啊！」\n\n橘福福CV\n中：谢莹\n日：诹访彩花\n\n—— 欢迎来到新艾利都！——\n▼ 2.0版本「云霞同归处」现已上线！\n限定S级代理人「仪玄」&amp;「耀嘉音」现已加入调频&amp;复刻。\n登录即可领取常驻S级代理人、常驻S级音擎和1600菲林，更有加密母带*20、周年庆头像及称号等奖励免费获取！\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210",
+    "timestamp": 1750392000,
+    "view_count": 6552556,
+    "comment_count": 17439,
+    "id": "BV1UWN4zJEn7_p1",
+    "_old_archive_ids": [
+      "bilibili 114709885948614_part1"
+    ],
+    "title": "《绝区零》橘福福角色展示 | 绝世豪虎 p01 《绝区零》橘福福角色展示 | 绝世豪虎",
+    "http_headers": {
+      "Referer": "https://www.bilibili.com/video/BV1UWN4zJEn7/"
+    },
+    "duration": 88.019,
+    "subtitles": {
+      "danmaku": [
+        {
+          "ext": "xml",
+          "url": "https://comment.bilibili.com/30583753248.xml"
+        }
+      ]
+    },
+    "webpage_url": "https://www.bilibili.com/video/BV1UWN4zJEn7/",
+    "webpage_url_basename": "BV1UWN4zJEn7",
+    "webpage_url_domain": "bilibili.com",
+    "extractor": "BiliBili",
+    "extractor_key": "BiliBili",
+    "thumbnails": [
+      {
+        "url": "http://i2.hdslb.com/bfs/archive/e2516ecb5a3469c9202e11e8cb83af769c9f5d67.jpg",
+        "id": "0"
+      }
+    ],
+    "display_id": "BV1UWN4zJEn7_p1",
+    "fulltitle": "《绝区零》橘福福角色展示 | 绝世豪虎 p01 《绝区零》橘福福角色展示 | 绝世豪虎",
+    "duration_string": "1:28",
+    "upload_date": "20250620",
+    "epoch": 1796854632,
+    "format": "720P 准高清+30280 - audio only",
+    "format_id": "100024+30280",
+    "ext": "mp4",
+    "protocol": "https+https",
+    "filesize_approx": 5715766,
+    "tbr": 519.5029999999999,
+    "width": 1280,
+    "height": 720,
+    "resolution": "1280x720",
+    "fps": 30.0,
+    "dynamic_range": "SDR",
+    "vcodec": "av01.0.00M.10.0.110.01.01.01.0",
+    "vbr": 314.121,
+    "aspect_ratio": 1.78,
+    "acodec": "mp4a.40.2",
+    "abr": 205.382,
+    "_type": "video",
+    "_version": {
+      "version": "2026.12.06",
+      "release_git_head": "7912b5ffb83f2ec6781f7945c295edd493522224",
+      "repository": "yt-dlp/yt-dlp"
+    }
+  },
+  "summary": {
+    "title": "绝区零橘福福角色展示剧情片段",
+    "game": "绝区零",
+    "summary": "本视频为绝区零中角色「橘福福」的角色展示过场动画，非攻略内容。画面呈现猛虎图案、日式庭院场景及粉色光效场景，伴随剧情对话互动，涉及角色云坤与大师姐等人物关系。全程无界面数值、装备信息、关卡或攻略步骤讲解，属于剧情片段录音。",
+    "chapters": [
+      {
+        "t": "00:00",
+        "title": "猛虎图案与云坤登场",
+        "points": [
+          "画面展示猛虎图案，文字标注「云须山上有猛虎」与「神通广大会武功」",
+          "角色云坤被称为大师姐，行侠仗义",
+          "对话提到「师姐好可爱」比作小猫咪，角色否认自己是小猫咪"
+        ]
+      },
+      {
+        "t": "01:00",
+        "title": "威胁性台词与互动片段",
+        "points": [
+          "出现威胁性台词「你也敢动！」",
+          "提及「最后一招」",
+          "再次称师姐可爱"
+        ]
+      }
+    ],
+    "entities": {
+      "bosses": [],
+      "items": [],
+      "skills": [
+        {
+          "name": "云坤（猛虎属性）",
+          "detail": "神通广大会武功，被称为德隆望重的大师姐"
+        }
+      ],
+      "locations": [
+        {
+          "name": "云须山",
+          "detail": "画面上有猛虎图案，文字标注「云须山上有猛虎」"
+        },
+        {
+          "name": "日式庭院",
+          "detail": "两名角色躲在拱门后观察远处的小猫"
+        }
+      ]
+    },
+    "build": {
+      "weapons_S": [],
+      "weapons_A": [],
+      "drive_discs": [],
+      "sub_stats": [],
+      "teams": [
+        "云坤",
+        "大师姐",
+        "橘福福"
+      ],
+      "main_stats": {},
+      "panel": ""
+    },
+    "tips": [
+      "本视频为剧情展示片段，不含任何攻略数值或装备信息，无法用于构建参考"
+    ],
+    "open_questions": [
+      "橘福福的技能机制与属性未说明",
+      "云坤是否为可操作角色还是仅剧情NPC不明确",
+      "大师姐的具体身份与人名未在素材中明确",
+      "视频是否后续有攻略内容（p02等）未知"
+    ]
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "云坤身上有猛虎，神通广大会武功，德隆望重大师姐，行侠仗义好威风。师姐好，师姐好，师姐好，把罐内好生打扫干净。师姐好可爱，是啊，像个小猫，小猫，小猫。我才不是小猫咪。师姐救我，大师姐的人。"
+    },
+    {
+      "start": 60.0,
+      "end": 88.0,
+      "text": "你也敢动！啊，喂，最后一招。哼，师姐，你好可爱啊。啊。"
+    }
+  ],
+  "frames": [
+    {
+      "t": 0.0,
+      "text": "画面展示猛虎图案，左右文字分别为“云须山上有猛虎”与“神通广大会武功”。底部字幕显示“神通广大会武功”，右上角标有“绝区零”。无界面数值或装备信息。"
+    },
+    {
+      "t": 22.0,
+      "text": "画面展示日式庭院场景，两名角色躲在拱门后观察远处的小猫。右上角显示“绝区零”水印，底部字幕为“师姐好可爱——”。无界面数值或装备信息。"
+    },
+    {
+      "t": 44.0,
+      "text": "画面呈现粉色光效场景，中心有一个发光的紫色圆形物体。右上角显示文字“绝区零”及bilibili标志。无界面、地图、装备、数值或BOSS信息可见。"
+    },
+    {
+      "t": 66.0,
+      "text": "画面展示一名角色蜷缩坐在纸箱内。背景为带有网格线的灰色空间。右上角显示文字“绝区零”及bilibili标志。纸箱侧面印有条形码、鱼形图案及数值10KG。无界面UI或装备信息。"
+    }
+  ],
+  "asr": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "云坤身上有猛虎，神通广大会武功，德隆望重大师姐，行侠仗义好威风。师姐好，师姐好，师姐好，把罐内好生打扫干净。师姐好可爱，是啊，像个小猫，小猫，小猫。我才不是小猫咪。师姐救我，大师姐的人。"
+    },
+    {
+      "start": 60.0,
+      "end": 88.0,
+      "text": "你也敢动！啊，喂，最后一招。哼，师姐，你好可爱啊。啊。"
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 30.0,
+      "end": 31.0,
+      "text": "招房升姐"
+    }
+  ]
+}

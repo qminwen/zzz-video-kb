@@ -1,0 +1,205 @@
+{
+  "info": {
+    "uploader": "绝区零",
+    "uploader_id": "1636034895",
+    "like_count": 461961,
+    "tags": [
+      "手游",
+      "手机游戏",
+      "PC",
+      "游戏",
+      "新游",
+      "莱卡恩",
+      "动作游戏",
+      "米哈游",
+      "公测定档",
+      "绝区零"
+    ],
+    "thumbnail": "http://i1.hdslb.com/bfs/archive/ebebc6b7e2523e7cf1d67d54f65d893c803eb12b.jpg",
+    "description": "「您委托的东西已经拿到了。」\r\n「但似乎还有没打扫干净的地方。」\r\n\r\n—— 欢迎来到新艾利都！——\r\n《绝区零》将于7月4日开启全平台公测！\r\n公测预约里程碑活动现已开启，预约最高可领「原装母带*20」等奖励。\r\n《绝区零》bilibili服预约地址：https://www.biligame.com/detail/?id=108434",
+    "timestamp": 1716868832,
+    "view_count": 8101789,
+    "comment_count": 16068,
+    "id": "BV16M4m167HU_p1",
+    "_old_archive_ids": [
+      "bilibili 1305035422_part1"
+    ],
+    "title": "《绝区零》莱卡恩角色展示丨狼质彬彬 p01 《绝区零》莱卡恩角色展示丨狼质彬彬",
+    "http_headers": {
+      "Referer": "https://www.bilibili.com/video/BV16M4m167HU/"
+    },
+    "duration": 165.802,
+    "subtitles": {
+      "danmaku": [
+        {
+          "ext": "xml",
+          "url": "https://comment.bilibili.com/1561490948.xml"
+        }
+      ]
+    },
+    "webpage_url": "https://www.bilibili.com/video/BV16M4m167HU/",
+    "webpage_url_basename": "BV16M4m167HU",
+    "webpage_url_domain": "bilibili.com",
+    "extractor": "BiliBili",
+    "extractor_key": "BiliBili",
+    "thumbnails": [
+      {
+        "url": "http://i1.hdslb.com/bfs/archive/ebebc6b7e2523e7cf1d67d54f65d893c803eb12b.jpg",
+        "id": "0"
+      }
+    ],
+    "display_id": "BV16M4m167HU_p1",
+    "fulltitle": "《绝区零》莱卡恩角色展示丨狼质彬彬 p01 《绝区零》莱卡恩角色展示丨狼质彬彬",
+    "duration_string": "2:45",
+    "upload_date": "20240528",
+    "epoch": 1796852819,
+    "format": "720P 准高清+30280 - audio only",
+    "format_id": "100024+30280",
+    "ext": "mp4",
+    "protocol": "https+https",
+    "filesize_approx": 12671810,
+    "tbr": 611.419,
+    "width": 1280,
+    "height": 720,
+    "resolution": "1280x720",
+    "fps": 30.0,
+    "dynamic_range": "SDR",
+    "vcodec": "av01.0.00M.10.0.110.01.01.01.0",
+    "vbr": 413.428,
+    "aspect_ratio": 1.78,
+    "acodec": "mp4a.40.2",
+    "abr": 197.991,
+    "_type": "video",
+    "_version": {
+      "version": "2026.12.06",
+      "release_git_head": "7912b5ffb83f2ec6781f7945c295edd493522224",
+      "repository": "yt-dlp/yt-dlp"
+    }
+  },
+  "summary": {
+    "title": "莱卡恩角色展示剧情片段",
+    "game": "绝区零",
+    "summary": "本视频为莱卡恩角色展示片段，属于剧情对话/过场动画内容，不涉及任何攻略要素。画面展示了委托任务完成后的收尾对话、角色面部特写以及室内场景告别场景，无BOSS、关卡、装备或数值信息可供提炼。",
+    "chapters": [
+      {
+        "t": "00:00",
+        "title": "委托任务收尾",
+        "points": [
+          "角色完成一项委托任务并拿到物品",
+          "提到还有未清理的地方"
+        ]
+      },
+      {
+        "t": "01:00",
+        "title": "简短确认反应",
+        "points": [
+          "角色简短回应/确认"
+        ]
+      },
+      {
+        "t": "02:00",
+        "title": "告别与感慨",
+        "points": [
+          "对物品或设计表示赞叹",
+          "提到「维多利亚家长」并表达期待下次合作"
+        ]
+      }
+    ],
+    "entities": {
+      "bosses": [],
+      "items": [
+        {
+          "name": "蓝色盒子（金色扣锁）",
+          "detail": "画面中两只手打开的容器，具体用途未说明"
+        }
+      ],
+      "skills": [],
+      "locations": [
+        {
+          "name": "室内场景（长桌与椅子）",
+          "detail": "3D室内场景，穿西装的角色站在桌旁"
+        }
+      ]
+    },
+    "build": {
+      "weapons_S": [],
+      "weapons_A": [],
+      "drive_discs": [],
+      "sub_stats": [],
+      "teams": [],
+      "main_stats": {},
+      "panel": ""
+    },
+    "tips": [],
+    "open_questions": [
+      "莱卡恩的技能机制与战斗定位未在本片段中展示",
+      "「维多利亚家长」具体指代何人或何物不清楚",
+      "委托任务的具体内容与奖励未说明",
+      "视频是否为完整攻略还是仅为剧情展示片段待确认"
+    ]
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "你委托的东西已经拿到了。啊啊啊啊啊！似乎还有没打扫干净的地方。"
+    },
+    {
+      "start": 60.0,
+      "end": 120.0,
+      "text": "哦。哦"
+    },
+    {
+      "start": 120.0,
+      "end": 165.72,
+      "text": "啊，没错，就是这个啊！多么标新立异的设计，让人挪不开眼睛。感谢知名维多利亚家长，期待下次再为您服务。"
+    }
+  ],
+  "frames": [
+    {
+      "t": 0.0,
+      "text": "画面显示两只手正在打开一个带有金色扣锁的蓝色盒子。右上角有“绝区零”和“bilibili”文字水印。无界面、地图、装备、数值或BOSS信息。"
+    },
+    {
+      "t": 41.5,
+      "text": "画面为全黑背景。右上角显示文字“绝区零”及bilibili标志。无界面、地图、装备、数值或BOSS信息。"
+    },
+    {
+      "t": 82.9,
+      "text": "画面显示角色面部特写，佩戴黑色面具与头部装置。右上角文字为“绝区零”及bilibili水印。无界面、地图或数值信息。"
+    },
+    {
+      "t": 124.4,
+      "text": "画面显示3D室内场景，包含长桌、椅子。一名穿西装的角色站在桌旁，双手高举。右上角文字为“绝区零”和“bilibili”。无界面UI、装备数值或BOSS信息。"
+    }
+  ],
+  "asr": [
+    {
+      "start": 0.0,
+      "end": 60.0,
+      "text": "你委托的东西已经拿到了。啊啊啊啊啊！似乎还有没打扫干净的地方。"
+    },
+    {
+      "start": 60.0,
+      "end": 120.0,
+      "text": "哦。哦"
+    },
+    {
+      "start": 120.0,
+      "end": 165.72,
+      "text": "啊，没错，就是这个啊！多么标新立异的设计，让人挪不开眼睛。感谢知名维多利亚家长，期待下次再为您服务。"
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 140.0,
+      "end": 141.0,
+      "text": "出工开"
+    },
+    {
+      "start": 150.0,
+      "end": 151.0,
+      "text": "维多利"
+    }
+  ]
+}
